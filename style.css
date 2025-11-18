@@ -1,0 +1,66 @@
+body {
+    background: linear-gradient(135deg, #FFC0CB, #ADD8E6, #98FB98, #FFFACD); 
+    
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-color: #f0f0f0; 
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.counter-app {
+    text-align: center;
+    padding: 30px 40px;
+    border-radius: 20px;
+    
+    border: 5px solid transparent; 
+    border-image: linear-gradient(45deg, #B0E0E6, #D8BFD8) 1;
+    
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+    background-color: rgba(255, 255, 255, 0.95); 
+}
+
+h1 {
+    color: #4682B4;
+    margin-bottom: 5px;
+}
+
+#counter-value {
+    font-size: 6em;
+    margin: 10px 0 30px;
+    font-weight: 800;
+    color: #333;
+    transition: color 0.1s, transform 0.1s; 
+}
+
+.buttons button, #btn-reset {
+    padding: 12px 25px;
+    margin: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#btn-increment { background-color: #90EE90; color: #333; }
+#btn-decrement { background-color: #FFA07A; color: #333; }
+#btn-reset { background-color: #87CEEB; color: #333; }
+
+button:hover {
+    transform: translateY(-3px) scale(1.05);
+}
+
+.note {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #6A5ACD;
+}
